@@ -19,14 +19,15 @@ app.use("/api/auth", require("./routes/authRoutes"));
 app.use("/api/posts", require("./routes/postRoutes"));
 app.use("/api/comments", require("./routes/commentRoutes"));
 
+app.get("/test", async(req , res) => {
+  res.json({
+    msg:"test was Successfully"
+  })
+});
+
 const PORT = process.env.PORT || 5001;
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
 
-app.get("/test", async(req , res) => {
-  res.json({
-    msg:"test was Successfully"
-  })
-});
