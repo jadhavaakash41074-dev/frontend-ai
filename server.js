@@ -24,3 +24,9 @@ const PORT = process.env.PORT || 5001;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
+
+app.get("/test", async(req , res) => {
+  res.json({
+    msg:"test was Successfully"
+  })
+});

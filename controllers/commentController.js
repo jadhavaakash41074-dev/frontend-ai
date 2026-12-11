@@ -22,6 +22,7 @@ async function classifyContent(text) {
       scores: data?.scores && typeof data.scores === "object" ? data.scores : {},
       fallbackApplied: false,
     };
+    
   } catch (err) {
     console.error("[Moderation ML Service Error]:", err.message);
     return {
