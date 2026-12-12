@@ -21,7 +21,7 @@ app.use("/api/comments", require("./routes/commentRoutes"));
 
 app.get("/test", async(req , res) => {
   res.json({
-    msg:"UPDATE : test was Successfully"
+    msg:"FINAL UPDATE : test was Successfully"
   })
 });
 
